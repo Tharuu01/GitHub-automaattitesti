@@ -1,0 +1,2 @@
+# GitHub-automaattitesti
+Python automaattitesti
